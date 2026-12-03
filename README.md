@@ -95,11 +95,11 @@ Identity, customer, catalog, sales and payment services behind an API gateway, w
 ### ✍️ Latest articles
 
 <!-- BLOG-POST-LIST:START -->
+- [Harness Engineering: Stop Building AI Agents You Can’t Control](https://medium.com/@danillo.fratta/harness-engineering-stop-building-ai-agents-you-cant-control-fb5e7821b3bc?source=rss-8db306d501b3------2)
 - [Harness Engineering: Never Trust an AI Agent to Retry Safely](https://medium.com/@danillo.fratta/harness-engineering-never-trust-an-ai-agent-to-retry-safely-5b3dd1372638?source=rss-8db306d501b3------2)
 - [Everyone Is Building Autonomous AI Agents. Who Is Controlling Them?](https://medium.com/@danillo.fratta/everyone-is-building-autonomous-ai-agents-who-is-controlling-them-1a1974b84df9?source=rss-8db306d501b3------2)
 - [Your AI Agent Can Call MCP Tools. But Who Controls What It Can Actually Do?](https://medium.com/@danillo.fratta/your-ai-agent-can-call-mcp-tools-but-who-controls-what-it-can-actually-do-96e9ef0859cb?source=rss-8db306d501b3------2)
 - [I Turned My AI Agent Into an Enterprise Monorepo. The Hard Part Wasn’t Moving Files.](https://medium.com/@danillo.fratta/i-turned-my-ai-agent-into-an-enterprise-monorepo-the-hard-part-wasnt-moving-files-c3316e365b14?source=rss-8db306d501b3------2)
-- [Building Agentic AI with DDD, CQRS, Vertical Slice and Hexagonal Architecture](https://medium.com/@danillo.fratta/building-agentic-ai-with-ddd-cqrs-vertical-slice-and-hexagonal-architecture-383b9f96e406?source=rss-8db306d501b3------2)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All articles on Medium](https://medium.com/@danillo.fratta)
